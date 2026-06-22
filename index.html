@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLIPY — Зарабатывай на клипах прямо сейчас</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- App Header -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo" data-target="landing">
+                CLIPY<span>!</span>
+            </a>
+            <nav class="nav-links" id="header-nav">
+                <!-- Links will change dynamically based on auth state in app.js -->
+                <a href="#" class="nav-link" id="nav-auth-btn" data-target="auth">Регистрация/Вход</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Views Container -->
+    <main>
+
+        <!-- 1. LANDING PAGE VIEW -->
+        <section id="landing-view" class="view-container active">
+            <div class="landing-hero">
+                <!-- Role Switcher -->
+                <div class="role-switcher">
+                    <button class="role-switcher-btn" id="switcher-advertiser">Я рекламодатель</button>
+                    <button class="role-switcher-btn active" id="switcher-clipper">Я клипер</button>
+                </div>
+                
+                <h1 class="landing-title" id="landing-headline">
+                    Начните <span>Зарабатывать</span> на клипах прямо сейчас!
+                </h1>
+                
+                <button class="btn btn-primary btn-lg" id="hero-start-btn">Начать сейчас!</button>
+            </div>
+
+            <!-- Video Clip Previews Grid -->
+            <div class="video-grid">
+                <!-- Video 1 -->
+                <div class="video-card">
+                    <img src="assets/clip_phone.png" alt="Clip preview" class="video-bg">
+                    <div class="video-overlay">
+                        <div class="video-top">
+                            <span class="video-logo">BXR BAR</span>
+                        </div>
+                        <div class="video-bottom">
+                            <h3 class="video-title">Hello Boss FIGHTS — filming product video...</h3>
+                            <div class="video-meta">
+                                <span class="video-stat">
+                                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 35.5 тыс.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-card">
+                    <img src="assets/clip_car.png" alt="Clip preview" class="video-bg">
+                    <div class="video-overlay">
+                        <div class="video-top">
+                            <span class="video-logo">Lada dabracar.by</span>
+                        </div>
+                        <div class="video-bottom">
+                            <h3 class="video-title">Купи LADA ISKRA Без первого взноса!</h3>
+                            <div class="video-meta">
+                                <span class="video-stat">
+                                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 120 тыс.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="video-card">
+                    <img src="assets/clip_tractor.png" alt="Clip preview" class="video-bg">
+                    <div class="video-overlay">
+                        <div class="video-top">
+                            <span class="video-logo">Тракторы Бел</span>
+                        </div>
+                        <div class="video-bottom">
+                            <h3 class="video-title">Минитрактор в рассрочку до 5 лет!</h3>
+                            <div class="video-meta">
+                                <span class="video-stat">
+                                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 89 тыс.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 4 -->
+                <div class="video-card">
+                    <img src="assets/clip_phone.png" alt="Clip preview" class="video-bg">
+                    <div class="video-overlay">
+                        <div class="video-top">
+                            <span class="video-logo">Xiaomi Store</span>
+                        </div>
+                        <div class="video-bottom">
+                            <h3 class="video-title">Телефоны без первого взноса! Смартфоны в рассрочку</h3>
+                            <div class="video-meta">
+                                <span class="video-stat">
+                                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 245 тыс.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 5 -->
+                <div class="video-card">
+                    <img src="assets/clip_car.png" alt="Clip preview" class="video-bg">
+                    <div class="video-overlay">
+                        <div class="video-top">
+                            <span class="video-logo">LADA Iskra</span>
+                        </div>
+                        <div class="video-bottom">
+                            <h3 class="video-title">LADA ISKRA от 43 900 BYN. Успей заказать!</h3>
+                            <div class="video-meta">
+                                <span class="video-stat">
+                                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 410 тыс.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 6 -->
+                <div class="video-card">
+                    <img src="assets/clip_girl.png" alt="Clip preview" class="video-bg">
+                    <div class="video-overlay">
+                        <div class="video-top">
+                            <span class="video-logo">LADA Granta</span>
+                        </div>
+                        <div class="video-bottom">
+                            <h3 class="video-title">LADA Granta от 390 BYN в месяц. Выбери кузов</h3>
+                            <div class="video-meta">
+                                <span class="video-stat">
+                                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 56 тыс.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact/Question Form -->
+            <div class="contact-section">
+                <h2 id="contact-title">Оставьте <span>интересующий</span> вас вопрос!</h2>
+                <div class="card-panel">
+                    <form id="contact-form">
+                        <div class="form-group" id="contact-name-group">
+                            <label for="contact-name">ФИО</label>
+                            <input type="text" id="contact-name" class="form-control" value="Вершинин Тимофей Олегович" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" class="form-control" value="tvershinin375@gmail.com" required>
+                        </div>
+                        <div class="form-group" id="contact-question-group">
+                            <label for="contact-question">Введите вопрос который вас интересует:</label>
+                            <textarea id="contact-question" rows="4" class="form-control" style="resize: none;">Хочу узнать подробнее о сотрудничестве с вами!</textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" id="contact-back-btn">Назад</button>
+                            <button type="submit" class="btn btn-primary" id="contact-submit-btn">Отправить</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. AUTH / REGISTRATION VIEW -->
+        <section id="auth-view" class="view-container">
+            <div class="auth-container">
+                <h1 id="auth-title">Добро пожаловать в <span>CLIPY!</span></h1>
+                
+                <div class="card-panel">
+                    <!-- Toggle Switch -->
+                    <div class="toggle-tab-container">
+                        <button class="toggle-tab" id="auth-toggle-login">Вход</button>
+                        <button class="toggle-tab active" id="auth-toggle-reg">Регистрация</button>
+                    </div>
+
+                    <form id="auth-form">
+                        <div class="form-group" id="auth-role-group">
+                            <label for="auth-role">Роль</label>
+                            <select id="auth-role" class="form-control">
+                                <option value="clipper" selected>Клипер (видеомейкер)</option>
+                                <option value="advertiser">Рекламодатель (компания)</option>
+                            </select>
+                        </div>
+                        <div class="form-group" id="auth-company-select-group" style="display: none;">
+                            <label for="auth-company-select">Выберите компанию</label>
+                            <select id="auth-company-select" class="form-control">
+                                <!-- Populated dynamically -->
+                            </select>
+                        </div>
+                        <div class="form-group" id="auth-company-name-group" style="display: none;">
+                            <label for="auth-company-name">Название вашей компании</label>
+                            <input type="text" id="auth-company-name" class="form-control" placeholder="Например: А1">
+                        </div>
+                        <div class="form-group" id="auth-company-desc-group" style="display: none;">
+                            <label for="auth-company-desc">Описание компании</label>
+                            <textarea id="auth-company-desc" rows="3" class="form-control" style="resize: none;" placeholder="Чем занимается ваша компания..."></textarea>
+                        </div>
+                        <div class="form-group" id="auth-name-group">
+                            <label for="auth-name">ФИО</label>
+                            <input type="text" id="auth-name" class="form-control" value="Вершинин Тимофей Олегович">
+                        </div>
+                        <div class="form-group" id="auth-birthday-group">
+                            <label for="auth-birthday">Дата рождения</label>
+                            <input type="text" id="auth-birthday" class="form-control" value="16.05.2006" placeholder="ДД.ММ.ГГГГ">
+                        </div>
+                        <div class="form-group">
+                            <label for="auth-email">Email</label>
+                            <input type="email" id="auth-email" class="form-control" value="tvershinin375@gmail.com" required>
+                        </div>
+                        <div class="form-group" id="auth-gender-group">
+                            <label for="auth-gender">Ваш пол:</label>
+                            <select id="auth-gender" class="form-control">
+                                <option value="Мужской" selected>Мужской</option>
+                                <option value="Женский">Женский</option>
+                            </select>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" id="auth-back-btn">Назад</button>
+                            <button type="submit" class="btn btn-primary" id="auth-submit-btn">Зарегистрироваться</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. CLIPPER DASHBOARD VIEW -->
+        <section id="clipper-dashboard-view" class="view-container">
+            <div class="breadcrumbs">
+                <a href="#" data-target="landing">Главная</a>
+                <span class="separator">&gt;</span>
+                <a href="#" id="breadcrumb-companies-link" style="color: var(--color-text-secondary); text-decoration: none;">Компании</a>
+                <span class="separator" id="breadcrumb-company-sep" style="display:none;">&gt;</span>
+                <span class="current" id="clipper-breadcrumb-company" style="display:none;"></span>
+            </div>
+
+            <div class="dashboard-layout">
+                <!-- Left Sidebar Filters -->
+                <aside class="sidebar-panel" id="clipper-sidebar" style="display: none;">
+                    <h2 class="sidebar-title">Фильтры</h2>
+                    
+                    <div class="filter-section my-company-only-filter" style="display: none; margin-bottom: 1.5rem;">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="filter-my-company" class="my-company-checkbox">
+                            <span class="checkbox-checkmark"></span>
+                            <span class="checkbox-label" style="font-weight: 600; color: var(--color-primary);">Моя компания</span>
+                        </label>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h3 class="filter-section-title">Оплата</h3>
+                        <div class="form-group">
+                            <label>от, $</label>
+                            <input type="number" step="0.01" id="filter-pay-min" class="filter-range-input" value="0.10">
+                        </div>
+                        <div class="form-group">
+                            <label>до, $</label>
+                            <input type="number" step="0.01" id="filter-pay-max" class="filter-range-input" value="3.24">
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3 class="filter-section-title">Фильтры</h3>
+                        <div class="filter-checkbox-list">
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="filter-checkbox" value="18+">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">18+</span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="filter-checkbox" value="Мужчина">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">Мужчина</span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="filter-checkbox" value="Камера">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">Камера</span>
+                            </label>
+                        </div>
+                        <select class="form-control" style="margin-top: 1rem; font-size: 0.8rem; padding: 0.5rem 1rem;">
+                            <option>остальные фильтры</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3 class="filter-section-title">Минимум просмотров</h3>
+                        <div class="form-group">
+                            <label>от</label>
+                            <input type="number" id="filter-views-min" class="filter-range-input" value="1000">
+                        </div>
+                        <div class="form-group">
+                            <label>до</label>
+                            <input type="number" id="filter-views-max" class="filter-range-input" value="20000">
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-sm" style="width: 100%;" id="apply-filters-btn">Применить</button>
+                </aside>
+
+                <!-- Responsive horizontal filter row -->
+                <div class="horizontal-filters-panel" id="horizontal-filters" style="display: none;">
+                    <div class="form-group my-company-only-filter" style="display: none; margin-bottom: 0;">
+                        <label>Моя компания</label>
+                        <div style="margin-top: 0.5rem;">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="h-filter-my-company" class="my-company-checkbox">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label" style="font-weight: 600; color: var(--color-primary);">Показать мою</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>Оплата (от / до)</label>
+                        <div class="filter-range-inputs">
+                            <input type="number" step="0.01" id="h-filter-pay-min" class="filter-range-input" value="0.10">
+                            <span class="filter-range-span">-</span>
+                            <input type="number" step="0.01" id="h-filter-pay-max" class="filter-range-input" value="3.24">
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>Фильтры</label>
+                        <div style="display: flex; gap: 1rem;">
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="h-filter-checkbox" value="18+">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">18+</span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="h-filter-checkbox" value="Мужчина">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">Мужчина</span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="h-filter-checkbox" value="Камера">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">Камера</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>Минимум просмотров (от / до)</label>
+                        <div class="filter-range-inputs">
+                            <input type="number" id="h-filter-views-min" class="filter-range-input" value="1000">
+                            <span class="filter-range-span">-</span>
+                            <input type="number" id="h-filter-views-max" class="filter-range-input" value="20000">
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary" id="h-apply-filters-btn">Применить</button>
+                </div>
+
+                <!-- Right Side Content Grid -->
+                <div class="dashboard-main">
+
+                    <!-- ===== MODE 1: COMPANIES LIST ===== -->
+                    <div id="companies-mode">
+                        <div class="dashboard-header">
+                            <div class="dashboard-header-right">
+                                <button class="btn btn-outline btn-sm" id="create-company-dash-btn">+ Создать компанию</button>
+                                <div class="balance-card">Баланс: <span id="clipper-balance">999.91$</span></div>
+                            </div>
+                        </div>
+                        <div class="dashboard-grid" id="companies-main-grid">
+                            <!-- Companies populated dynamically by app.js -->
+                        </div>
+                    </div>
+
+                    <!-- ===== MODE 2: COMPANY BRIEFS ===== -->
+                    <div id="company-briefs-mode" style="display:none;">
+                        <div class="dashboard-header">
+                            <div style="display:flex; align-items:center; gap:1rem; flex-wrap:wrap;">
+                                <button class="btn btn-outline btn-sm" id="back-to-companies-btn">← Все компании</button>
+                                <span id="viewing-company-name-header" style="font-size:1.1rem; font-weight:700; color: var(--color-primary);"></span>
+                            </div>
+                            <div class="dashboard-header-right">
+                                <button class="btn btn-primary btn-sm" id="create-brief-for-company-btn" style="display:none;">+ Создать объявление</button>
+                            </div>
+                        </div>
+                        <p id="viewing-company-info-bar" style="padding: 0.6rem 0; border-bottom: 1px solid var(--border-color); margin-bottom: 1.5rem; margin-top: 0; color: var(--color-text-secondary); font-size: 0.9rem; line-height: 1.5;"></p>
+                        <div class="dashboard-grid" id="clipper-tasks-grid">
+                            <!-- Briefs for selected company, populated dynamically -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ADVERTISER DASHBOARD VIEW -->
+        <section id="advertiser-dashboard-view" class="view-container">
+            <div class="breadcrumbs">
+                <a href="#" data-target="landing">Главная</a>
+                <span class="separator">&gt;</span>
+                <span class="current">Кампании</span>
+            </div>
+
+            <div class="dashboard-layout">
+                <!-- Left Sidebar Filters -->
+                <aside class="sidebar-panel">
+                    <h2 class="sidebar-title">Фильтры</h2>
+                    
+                    <div class="filter-section my-company-only-filter" style="display: none; margin-bottom: 1.5rem;">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="adv-filter-my-company" class="my-company-checkbox">
+                            <span class="checkbox-checkmark"></span>
+                            <span class="checkbox-label" style="font-weight: 600; color: var(--color-primary);">Моя компания</span>
+                        </label>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3 class="filter-section-title">Средняя оплата</h3>
+                        <div class="form-group">
+                            <label>от, $</label>
+                            <input type="number" step="0.01" id="adv-filter-pay-min" class="filter-range-input" value="0.10">
+                        </div>
+                        <div class="form-group">
+                            <label>до, $</label>
+                            <input type="number" step="0.01" id="adv-filter-pay-max" class="filter-range-input" value="3.24">
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3 class="filter-section-title">Компании</h3>
+                        <div class="filter-checkbox-list">
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="company-checkbox" value="А1">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">А1</span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="company-checkbox" value="Белтелеком">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">Белтелеком</span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="company-checkbox" value="Деловая сеть">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">Деловая сеть</span>
+                            </label>
+                        </div>
+                        <select class="form-control" style="margin-top: 1rem; font-size: 0.8rem; padding: 0.5rem 1rem;">
+                            <option>остальные компании</option>
+                        </select>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-sm" style="width: 100%;" id="adv-apply-filters-btn">Применить</button>
+                </aside>
+
+                <!-- Responsive horizontal filter row for advertiser -->
+                <div class="horizontal-filters-panel" id="adv-horizontal-filters">
+                    <div class="form-group my-company-only-filter" style="display: none; margin-bottom: 0;">
+                        <label>Моя компания</label>
+                        <div style="margin-top: 0.5rem;">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="adv-h-filter-my-company" class="my-company-checkbox">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label" style="font-weight: 600; color: var(--color-primary);">Показать мою</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>Средняя оплата (от / до)</label>
+                        <div class="filter-range-inputs">
+                            <input type="number" step="0.01" id="adv-h-filter-pay-min" class="filter-range-input" value="0.10">
+                            <span class="filter-range-span">-</span>
+                            <input type="number" step="0.01" id="adv-h-filter-pay-max" class="filter-range-input" value="3.24">
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>Компании</label>
+                        <div style="display: flex; gap: 1rem;">
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="adv-h-company-checkbox" value="А1">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">А1</span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="adv-h-company-checkbox" value="Белтелеком">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">Белтелеком</span>
+                            </label>
+                            <label class="checkbox-container">
+                                <input type="checkbox" class="adv-h-company-checkbox" value="Деловая сеть">
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">Деловая сеть</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary" id="adv-h-apply-filters-btn">Применить</button>
+                </div>
+
+                <!-- Right Side Content Grid -->
+                <div class="dashboard-main">
+                    <div class="dashboard-header">
+                        <div class="role-switcher" style="margin-bottom: 0;">
+                            <button class="role-switcher-btn active">Я рекламодатель</button>
+                            <button class="role-switcher-btn" id="dashboard-to-clipper-btn">Я клипер</button>
+                        </div>
+                        <button class="btn btn-primary btn-sm" id="create-brief-btn">Создать объявление</button>
+                    </div>
+
+                    <div class="dashboard-grid" id="advertiser-campaigns-grid">
+                        <!-- populated dynamically -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CREATE BRIEF / ANNOUNCEMENT VIEW -->
+        <section id="create-brief-view" class="view-container">
+            <div class="breadcrumbs">
+                <a href="#" data-target="landing">Главная</a>
+                <span class="separator">&gt;</span>
+                <a href="#" data-target="advertiser-dashboard">Белтелеком</a>
+                <span class="separator">&gt;</span>
+                <span class="current">создание объявления</span>
+            </div>
+
+            <div class="brief-container">
+                <h1>Создать объявление</h1>
+                
+                <div class="card-panel">
+                    <form id="create-brief-form">
+                        <div class="form-group">
+                            <label for="brief-title">Название объявления</label>
+                            <input type="text" id="brief-title" class="form-control" value="Снять рекламу для смартфона Huawei P30 Lite" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>минимальное кол-во просмотров</label>
+                            
+                            <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: 0.5rem;">
+                                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                    <input type="number" step="0.01" id="brief-pay" class="form-control" style="width: 100px;" value="1.00" required>
+                                    <span style="color: var(--color-text-secondary); font-weight: 600;">$ /</span>
+                                    <input type="number" id="brief-target-views" class="form-control" style="width: 150px;" value="10000" required>
+                                    
+                                    <!-- Play SVG Icon -->
+                                    <svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: var(--color-primary); margin-left: 0.25rem;"><path d="M8 5v14l11-7z"/></svg>
+                                </div>
+                                
+                                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                    <span style="color: var(--color-text-secondary); font-size: 0.95rem;">минимум:</span>
+                                    <input type="number" id="brief-min-views" class="form-control" style="width: 120px;" value="1000" required>
+                                    
+                                    <!-- Play SVG Icon -->
+                                    <svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: var(--color-primary); margin-left: 0.25rem;"><path d="M8 5v14l11-7z"/></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Tags Selection -->
+                        <div class="form-group">
+                            <label style="display: flex; align-items: center; gap: 0.5rem;">
+                                Требования 
+                                <button type="button" class="tag-add-btn" id="add-tag-trigger">+</button>
+                            </label>
+                            <div class="tag-selector-wrapper" id="brief-tags-list" style="margin-top: 1rem;">
+                                <span class="tag-interactive-badge" data-value="18+">18+</span>
+                                <span class="tag-interactive-badge" data-value="Мужчина">Мужчина</span>
+                                <span class="tag-interactive-badge" data-value="Камера">Камера</span>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" id="brief-back-btn">Назад</button>
+                            <button type="button" class="btn btn-outline" id="brief-save-btn">Сохранить</button>
+                            <button type="submit" class="btn btn-primary" id="brief-publish-btn">Выложить</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. USER PROFILE VIEW -->
+        <section id="profile-view" class="view-container">
+            <div class="breadcrumbs">
+                <a href="#" data-target="landing">Главная</a>
+                <span class="separator">&gt;</span>
+                <span class="current">профиль</span>
+            </div>
+
+            <div class="profile-container">
+                <h1>Профиль</h1>
+                
+                <div class="card-panel">
+                    <div class="profile-card">
+                        <!-- Left Side Info -->
+                        <div class="profile-avatar-section">
+                            <div class="profile-avatar-frame">
+                                <img src="assets/avatar.png" alt="Avatar">
+                            </div>
+                            <div class="profile-id" id="profile-user-id">id: 123456789</div>
+                            
+                            <div class="profile-stats-box">
+                                <h3 class="profile-stats-title">Общая статистика:</h3>
+                                <div class="profile-stat-row">
+                                    Заработано: <span id="profile-earned">999.91$</span>
+                                </div>
+                                <div class="profile-stat-row">
+                                    Принято видео: <span id="profile-videos">6767</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Right Side Info -->
+                        <div class="profile-info-section">
+                            <div class="profile-name" id="profile-user-name">Вершинин Тимофей Олегович</div>
+                            <div class="profile-meta-info" id="profile-user-age">20 лет</div>
+                            <div class="profile-meta-info" id="profile-user-lang">Язык: русский</div>
+                            
+                            <div class="profile-divider"></div>
+                            
+                            <div class="profile-bio" id="profile-user-bio" style="margin-bottom: 1.5rem;">
+                                Программист, экономист, дизайнер и просто профессионал всех возможных дел
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT US VIEW (DETAILED PAGE FROM FOOTER) -->
+        <section id="contact-us-view" class="view-container">
+            <div class="breadcrumbs">
+                <a href="#" data-target="landing">Главная</a>
+                <span class="separator">&gt;</span>
+                <span class="current">связаться с нами</span>
+            </div>
+
+            <div class="contact-section">
+                <h2>Заполните форму для связи с нами!</h2>
+                
+                <div class="card-panel">
+                    <form id="contact-us-form">
+                        <div class="form-group" id="contact-us-name-group">
+                            <label for="contact-us-name">ФИО</label>
+                            <input type="text" id="contact-us-name" class="form-control" value="Вершинин Тимофей Олегович" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-us-email">Email</label>
+                            <input type="email" id="contact-us-email" class="form-control" value="tvershinin375@gmail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-us-question">Введите вопрос который вас интересует:</label>
+                            <textarea id="contact-us-question" rows="4" class="form-control" style="resize: none;" required>Хочу узнать подробнее о сотрудничестве с вами!</textarea>
+                        </div>
+
+                        <!-- Humorous Checkbox -->
+                        <div class="form-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="contact-us-agree-chk" required>
+                                <span class="checkbox-checkmark"></span>
+                                <span class="checkbox-label">
+                                    Согласен на обработку персональных данных, политикой конфиденциальности, условий пользования и вообще что мы красавчики
+                                </span>
+                            </label>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" id="contact-us-back-btn">Назад</button>
+                            <button type="submit" class="btn btn-primary" id="contact-us-submit-btn">Отправить</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- App Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="#" class="footer-link" id="foot-about-btn" data-target="about-modal">О нас</a>
+                <span>|</span>
+                <a href="#" class="footer-link" id="foot-contacts-btn" data-target="contacts-modal">Контакты</a>
+                <span>|</span>
+                <a href="#" class="footer-link" data-target="contact-us">Связаться с нами</a>
+                <span>|</span>
+                <a href="#" class="footer-link" id="foot-privacy-btn" data-target="privacy-modal">Политика конфиденциальности</a>
+                <span>|</span>
+                <a href="#" class="footer-link" id="foot-coop-btn" data-target="coop-modal">Сотрудничество</a>
+                <span>|</span>
+                <a href="#" class="footer-link" id="foot-terms-btn" data-target="terms-modal">условия пользования</a>
+            </div>
+            
+            <div class="footer-copyright">
+                2026 - все права защищены
+            </div>
+        </div>
+        
+        <!-- Large background Clipy logo watermark -->
+        <div class="footer-watermark">CLIPY</div>
+    </footer>
+
+    <!-- Task/Campaign Details Modal (Clipper Dashboard Detail View) -->
+    <div class="modal-overlay" id="task-detail-modal">
+        <div class="modal-box">
+            <button class="modal-close" id="task-modal-close-btn">&times;</button>
+            <h2 class="modal-title" id="modal-task-title">Детали задания</h2>
+            <div class="modal-body">
+                <div class="modal-item">
+                    <div class="modal-label">Компания</div>
+                    <div class="modal-value" id="modal-task-company">Белтелеком</div>
+                </div>
+                <div class="modal-item">
+                    <div class="modal-label">Описание</div>
+                    <div class="modal-value" id="modal-task-desc">-</div>
+                </div>
+                <div class="modal-item">
+                    <div class="modal-label">Оплата / Просмотры</div>
+                    <div class="modal-value" id="modal-task-payout">-</div>
+                </div>
+                <div class="modal-item">
+                    <div class="modal-label">Минимальный лимит просмотров</div>
+                    <div class="modal-value" id="modal-task-min-views">-</div>
+                </div>
+                <div class="modal-item">
+                    <div class="modal-label">Требования</div>
+                    <div class="task-card-tags" id="modal-task-tags">
+                        <!-- tags -->
+                    </div>
+                </div>
+
+                <!-- Submissions section (visible only to Advertiser owner) -->
+                <div class="modal-item" id="modal-submissions-section" style="display: none; border-top: 1px solid var(--border-color); padding-top: 1rem; margin-top: 1rem;">
+                    <div class="modal-label" style="margin-bottom: 0.5rem;">Отправленные отчеты (ссылки)</div>
+                    <div id="modal-submissions-list" style="display: flex; flex-direction: column; gap: 0.5rem; max-height: 150px; overflow-y: auto;">
+                        <!-- List entries populated dynamically -->
+                    </div>
+                </div>
+
+                <!-- Submit Link section (visible to Clipper or any user viewing a foreign brief) -->
+                <div class="modal-item" id="modal-submit-link-section" style="display: none; border-top: 1px solid var(--border-color); padding-top: 1rem; margin-top: 1rem;">
+                    <div class="modal-label">Отправить ссылку на выполненный клип</div>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem;">
+                        <input type="url" id="modal-submit-link-input" class="form-control" style="font-size: 0.85rem;" placeholder="https://tiktok.com/@user/video/...">
+                        <button class="btn btn-primary btn-sm" id="modal-task-submit-link-btn" style="white-space: nowrap;">Отправить</button>
+                    </div>
+                </div>
+            </div>
+            <div class="form-actions" style="margin-top: 0; justify-content: flex-end; gap: 0.5rem;">
+                <button class="btn btn-outline" id="modal-task-back-btn">Закрыть</button>
+                <button class="btn btn-outline" id="modal-task-edit-btn" style="display: none; border-color: var(--color-primary); color: var(--color-primary);">Редактировать</button>
+                <button class="btn btn-primary" id="modal-task-accept-btn">Взять в работу</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Generic Informational Modal (Footer Links) -->
+    <div class="modal-overlay" id="info-modal">
+        <div class="modal-box">
+            <button class="modal-close" id="info-modal-close-btn">&times;</button>
+            <h2 class="modal-title" id="info-modal-title">Информация</h2>
+            <div class="modal-body" id="info-modal-content">
+                <!-- dynamically loaded content -->
+            </div>
+            <div class="form-actions" style="margin-top: 0; justify-content: flex-end;">
+                <button class="btn btn-primary" id="info-modal-ok-btn">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Tag Creation Modal -->
+    <div class="modal-overlay" id="tag-create-modal">
+        <div class="modal-box" style="max-width: 400px;">
+            <button class="modal-close" id="tag-modal-close-btn">&times;</button>
+            <h2 class="modal-title">Добавить требование</h2>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="new-tag-input">Название требования</label>
+                    <input type="text" id="new-tag-input" class="form-control" placeholder="Например: Смартфон, 25+" required>
+                </div>
+            </div>
+            <div class="form-actions" style="margin-top: 0; justify-content: flex-end;">
+                <button class="btn btn-outline" id="tag-modal-cancel-btn">Отмена</button>
+                <button class="btn btn-primary" id="tag-modal-add-btn">Добавить</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Company Modal -->
+    <div class="modal-overlay" id="create-company-modal">
+        <div class="modal-box" style="max-width: 480px;">
+            <button class="modal-close" id="create-company-modal-close">×</button>
+            <h2 class="modal-title">Создать компанию</h2>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="new-company-modal-name">Название компании</label>
+                    <input type="text" id="new-company-modal-name" class="form-control" placeholder="Например: А1 Беларусь" required>
+                </div>
+                <div class="form-group">
+                    <label for="new-company-modal-desc">Описание компании</label>
+                    <textarea id="new-company-modal-desc" rows="3" class="form-control" style="resize: vertical;" placeholder="Чем занимается компания, какие продукты продвигает..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="new-company-modal-pay">Средняя оплата за объявление, $</label>
+                    <input type="number" id="new-company-modal-pay" class="form-control" step="0.01" min="0.1" value="0.50">
+                </div>
+            </div>
+            <div class="form-actions" style="margin-top: 0; justify-content: flex-end; gap: 0.75rem;">
+                <button class="btn btn-outline" id="create-company-modal-cancel">Отмена</button>
+                <button class="btn btn-primary" id="create-company-modal-confirm">🚀 Создать</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
